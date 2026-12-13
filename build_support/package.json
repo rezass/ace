@@ -2,16 +2,16 @@
     "name": "ace-builds",
     "main": "./src-noconflict/ace.js",
     "typings": "ace.d.ts",
-    "version": "1.4.12-texready.2",
+    "version": "1.4.12-texready.3",
     "description": "Ace (Ajax.org Cloud9 Editor)",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/amircloner/ace.git"
+        "url": "git+https://github.com/rezass/ace.git"
     },
     "author": "Ace Contributors",
     "license": "BSD-3-Clause",
     "bugs": {
-        "url": "https://github.com/amircloner/ace/issues"
+        "url": "https://github.com/rezass/ace/issues"
     },
-    "homepage": "https://github.com/amircloner/ace"
+    "homepage": "https://github.com/rezass/ace"
 }
